@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TODO APP</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{%url 'home'%}">TODO App</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarColor02">
+      <ul class="navbar-nav me-auto">
+         <li class="nav-item">
+          <a class="nav-link" href="{%url 'task' %}">Task </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{%url 'list' %}">Task List</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<marquee> Welcome to our TODO APP </marquee>
+<div class="card border-success mb-3" >
+  <div class="card-header"> <strong> Welcome,</strong> </div>
+  <div class="card-body">
+    <h4 class="card-title">Welcome to our TODO App</h4>
+    <p class="card-text">This is TODO APP created by using Django Backend.</p>
+  </div>
+<footer class="bg-dark text-light text-center py-3 fixed-bottom">
+  <div class="container">&trade; TODO App</div>
+</footer>
+</body>
+</html>
